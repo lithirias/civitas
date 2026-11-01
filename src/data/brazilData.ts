@@ -2,7 +2,7 @@ import { BrazilDataset } from '../types';
 
 export const initialBrazilData: BrazilDataset = {
   metadata: {
-    lastUpdated: '2026-10-28',
+    lastUpdated: '2026-11-01',
     version: '1.0.0',
     sources: [
       { name: 'Câmara dos Deputados (Dados Abertos)', url: 'https://dadosabertos.camara.leg.br' },
